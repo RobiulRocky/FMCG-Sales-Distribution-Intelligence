@@ -1,0 +1,121 @@
+store_id,area,store_type,brand,category,sku,price_bdt,stock_units,shelf_facings,competitor_brands,promotion,available
+S001,Dhanmondi,Traditional Retail,Unilever,Personal Care,UNI-PER-1,157,3,5,1,No,Yes
+S001,Dhanmondi,Traditional Retail,Nestle,Beverages,NES-BEV-1,221,15,1,4,Yes,Yes
+S001,Dhanmondi,Traditional Retail,PRAN,Food,PRA-FOO-1,137,17,6,4,No,Yes
+S001,Dhanmondi,Traditional Retail,ACI,Home Care,ACI-HOM-1,184,4,8,4,Yes,Yes
+S002,Mirpur,Traditional Retail,Unilever,Personal Care,UNI-PER-2,172,6,5,2,Yes,Yes
+S002,Mirpur,Traditional Retail,Nestle,Beverages,NES-BEV-2,261,5,7,2,No,Yes
+S002,Mirpur,Traditional Retail,PRAN,Food,PRA-FOO-2,96,18,7,4,No,Yes
+S002,Mirpur,Traditional Retail,ACI,Home Care,ACI-HOM-2,199,20,6,3,No,Yes
+S003,Uttara,Supermarket,Unilever,Personal Care,UNI-PER-3,194,15,1,1,No,Yes
+S003,Uttara,Supermarket,Nestle,Beverages,NES-BEV-3,226,26,5,4,No,Yes
+S003,Uttara,Supermarket,PRAN,Food,PRA-FOO-3,105,9,1,2,No,Yes
+S003,Uttara,Supermarket,ACI,Home Care,ACI-HOM-3,224,33,2,4,No,Yes
+S004,Mohammadpur,Traditional Retail,Unilever,Personal Care,UNI-PER-4,161,11,2,4,No,Yes
+S004,Mohammadpur,Traditional Retail,Nestle,Beverages,NES-BEV-4,266,28,4,3,No,Yes
+S004,Mohammadpur,Traditional Retail,PRAN,Food,PRA-FOO-4,100,17,1,1,No,Yes
+S004,Mohammadpur,Traditional Retail,ACI,Home Care,ACI-HOM-4,214,17,2,1,No,Yes
+S005,Banani,Traditional Retail,Unilever,Personal Care,UNI-PER-5,189,28,6,4,No,Yes
+S005,Banani,Traditional Retail,Nestle,Beverages,NES-BEV-5,227,4,5,3,Yes,Yes
+S005,Banani,Traditional Retail,PRAN,Food,PRA-FOO-5,116,26,4,1,No,Yes
+S005,Banani,Traditional Retail,ACI,Home Care,ACI-HOM-5,221,34,7,1,No,Yes
+S006,Jatrabari,Supermarket,Unilever,Personal Care,UNI-PER-6,159,17,7,4,No,Yes
+S006,Jatrabari,Supermarket,Nestle,Beverages,NES-BEV-6,235,18,3,2,No,Yes
+S006,Jatrabari,Supermarket,PRAN,Food,PRA-FOO-6,127,12,4,2,No,Yes
+S006,Jatrabari,Supermarket,ACI,Home Care,ACI-HOM-6,215,19,5,1,No,Yes
+S007,Dhanmondi,Traditional Retail,Unilever,Personal Care,UNI-PER-7,165,32,2,4,Yes,Yes
+S007,Dhanmondi,Traditional Retail,Nestle,Beverages,NES-BEV-7,248,32,1,2,No,Yes
+S007,Dhanmondi,Traditional Retail,PRAN,Food,PRA-FOO-7,120,33,8,3,Yes,Yes
+S007,Dhanmondi,Traditional Retail,ACI,Home Care,ACI-HOM-7,195,19,6,1,No,Yes
+S008,Mirpur,Traditional Retail,Unilever,Personal Care,UNI-PER-8,167,26,8,1,No,Yes
+S008,Mirpur,Traditional Retail,Nestle,Beverages,NES-BEV-8,235,22,6,2,No,Yes
+S008,Mirpur,Traditional Retail,PRAN,Food,PRA-FOO-8,131,17,1,4,Yes,Yes
+S008,Mirpur,Traditional Retail,ACI,Home Care,ACI-HOM-8,225,25,5,4,Yes,Yes
+S009,Uttara,Supermarket,Unilever,Personal Care,UNI-PER-9,176,27,1,3,No,Yes
+S009,Uttara,Supermarket,Nestle,Beverages,NES-BEV-9,232,26,1,4,No,Yes
+S009,Uttara,Supermarket,PRAN,Food,PRA-FOO-9,112,20,5,1,No,Yes
+S009,Uttara,Supermarket,ACI,Home Care,ACI-HOM-9,209,2,2,1,No,Yes
+S010,Mohammadpur,Traditional Retail,Unilever,Personal Care,UNI-PER-10,159,19,4,4,No,Yes
+S010,Mohammadpur,Traditional Retail,Nestle,Beverages,NES-BEV-10,249,12,6,2,Yes,Yes
+S010,Mohammadpur,Traditional Retail,PRAN,Food,PRA-FOO-10,139,19,6,3,No,Yes
+S010,Mohammadpur,Traditional Retail,ACI,Home Care,ACI-HOM-10,193,5,2,1,No,Yes
+S011,Banani,Traditional Retail,Unilever,Personal Care,UNI-PER-11,167,27,6,4,No,Yes
+S011,Banani,Traditional Retail,Nestle,Beverages,NES-BEV-11,254,14,3,3,No,Yes
+S011,Banani,Traditional Retail,PRAN,Food,PRA-FOO-11,132,23,3,4,Yes,Yes
+S011,Banani,Traditional Retail,ACI,Home Care,ACI-HOM-11,219,30,2,3,No,Yes
+S012,Jatrabari,Supermarket,Unilever,Personal Care,UNI-PER-12,179,0,4,1,Yes,No
+S012,Jatrabari,Supermarket,Nestle,Beverages,NES-BEV-12,231,13,8,3,No,Yes
+S012,Jatrabari,Supermarket,PRAN,Food,PRA-FOO-12,100,17,5,4,No,Yes
+S012,Jatrabari,Supermarket,ACI,Home Care,ACI-HOM-12,187,28,8,4,No,Yes
+S013,Dhanmondi,Traditional Retail,Unilever,Personal Care,UNI-PER-13,156,27,7,4,Yes,Yes
+S013,Dhanmondi,Traditional Retail,Nestle,Beverages,NES-BEV-13,224,23,8,3,No,Yes
+S013,Dhanmondi,Traditional Retail,PRAN,Food,PRA-FOO-13,139,26,7,2,Yes,Yes
+S013,Dhanmondi,Traditional Retail,ACI,Home Care,ACI-HOM-13,191,17,5,1,No,Yes
+S014,Mirpur,Traditional Retail,Unilever,Personal Care,UNI-PER-14,166,4,7,3,No,Yes
+S014,Mirpur,Traditional Retail,Nestle,Beverages,NES-BEV-14,231,3,7,4,No,Yes
+S014,Mirpur,Traditional Retail,PRAN,Food,PRA-FOO-14,116,4,1,4,No,Yes
+S014,Mirpur,Traditional Retail,ACI,Home Care,ACI-HOM-14,202,20,3,3,No,Yes
+S015,Uttara,Supermarket,Unilever,Personal Care,UNI-PER-15,156,33,7,1,Yes,Yes
+S015,Uttara,Supermarket,Nestle,Beverages,NES-BEV-15,229,10,3,4,Yes,Yes
+S015,Uttara,Supermarket,PRAN,Food,PRA-FOO-15,118,1,7,2,Yes,Yes
+S015,Uttara,Supermarket,ACI,Home Care,ACI-HOM-15,182,24,1,3,No,Yes
+S016,Mohammadpur,Traditional Retail,Unilever,Personal Care,UNI-PER-16,157,30,6,1,Yes,Yes
+S016,Mohammadpur,Traditional Retail,Nestle,Beverages,NES-BEV-16,228,8,6,1,No,Yes
+S016,Mohammadpur,Traditional Retail,PRAN,Food,PRA-FOO-16,144,26,4,3,No,Yes
+S016,Mohammadpur,Traditional Retail,ACI,Home Care,ACI-HOM-16,189,2,5,3,Yes,Yes
+S017,Banani,Traditional Retail,Unilever,Personal Care,UNI-PER-17,156,13,8,3,No,Yes
+S017,Banani,Traditional Retail,Nestle,Beverages,NES-BEV-17,266,33,6,3,Yes,Yes
+S017,Banani,Traditional Retail,PRAN,Food,PRA-FOO-17,112,7,7,3,No,Yes
+S017,Banani,Traditional Retail,ACI,Home Care,ACI-HOM-17,183,24,7,3,Yes,Yes
+S018,Jatrabari,Supermarket,Unilever,Personal Care,UNI-PER-18,167,26,2,1,No,Yes
+S018,Jatrabari,Supermarket,Nestle,Beverages,NES-BEV-18,245,9,2,1,No,Yes
+S018,Jatrabari,Supermarket,PRAN,Food,PRA-FOO-18,133,12,4,2,Yes,Yes
+S018,Jatrabari,Supermarket,ACI,Home Care,ACI-HOM-18,199,19,7,2,No,Yes
+S019,Dhanmondi,Traditional Retail,Unilever,Personal Care,UNI-PER-19,152,18,2,2,No,Yes
+S019,Dhanmondi,Traditional Retail,Nestle,Beverages,NES-BEV-19,269,14,7,4,No,Yes
+S019,Dhanmondi,Traditional Retail,PRAN,Food,PRA-FOO-19,136,9,4,4,No,Yes
+S019,Dhanmondi,Traditional Retail,ACI,Home Care,ACI-HOM-19,191,19,3,4,No,Yes
+S020,Mirpur,Traditional Retail,Unilever,Personal Care,UNI-PER-20,151,24,7,4,No,Yes
+S020,Mirpur,Traditional Retail,Nestle,Beverages,NES-BEV-20,253,6,7,2,No,Yes
+S020,Mirpur,Traditional Retail,PRAN,Food,PRA-FOO-20,139,29,6,2,No,Yes
+S020,Mirpur,Traditional Retail,ACI,Home Care,ACI-HOM-20,187,5,1,3,No,Yes
+S021,Uttara,Supermarket,Unilever,Personal Care,UNI-PER-21,184,16,6,3,No,Yes
+S021,Uttara,Supermarket,Nestle,Beverages,NES-BEV-21,222,19,6,4,No,Yes
+S021,Uttara,Supermarket,PRAN,Food,PRA-FOO-21,114,34,3,4,No,Yes
+S021,Uttara,Supermarket,ACI,Home Care,ACI-HOM-21,226,10,3,2,Yes,Yes
+S022,Mohammadpur,Traditional Retail,Unilever,Personal Care,UNI-PER-22,184,10,6,2,No,Yes
+S022,Mohammadpur,Traditional Retail,Nestle,Beverages,NES-BEV-22,222,30,5,2,Yes,Yes
+S022,Mohammadpur,Traditional Retail,PRAN,Food,PRA-FOO-22,114,30,2,2,No,Yes
+S022,Mohammadpur,Traditional Retail,ACI,Home Care,ACI-HOM-22,189,31,3,4,No,Yes
+S023,Banani,Traditional Retail,Unilever,Personal Care,UNI-PER-23,174,3,1,4,No,Yes
+S023,Banani,Traditional Retail,Nestle,Beverages,NES-BEV-23,264,25,6,2,No,Yes
+S023,Banani,Traditional Retail,PRAN,Food,PRA-FOO-23,97,11,7,2,No,Yes
+S023,Banani,Traditional Retail,ACI,Home Care,ACI-HOM-23,183,19,5,2,No,Yes
+S024,Jatrabari,Supermarket,Unilever,Personal Care,UNI-PER-24,188,2,8,3,Yes,Yes
+S024,Jatrabari,Supermarket,Nestle,Beverages,NES-BEV-24,258,8,5,1,No,Yes
+S024,Jatrabari,Supermarket,PRAN,Food,PRA-FOO-24,126,24,4,1,No,Yes
+S024,Jatrabari,Supermarket,ACI,Home Care,ACI-HOM-24,209,31,8,2,No,Yes
+S025,Dhanmondi,Traditional Retail,Unilever,Personal Care,UNI-PER-25,169,30,8,3,No,Yes
+S025,Dhanmondi,Traditional Retail,Nestle,Beverages,NES-BEV-25,236,27,7,4,Yes,Yes
+S025,Dhanmondi,Traditional Retail,PRAN,Food,PRA-FOO-25,112,15,6,2,No,Yes
+S025,Dhanmondi,Traditional Retail,ACI,Home Care,ACI-HOM-25,188,30,4,2,No,Yes
+S026,Mirpur,Traditional Retail,Unilever,Personal Care,UNI-PER-26,162,19,8,2,No,Yes
+S026,Mirpur,Traditional Retail,Nestle,Beverages,NES-BEV-26,234,21,4,3,No,Yes
+S026,Mirpur,Traditional Retail,PRAN,Food,PRA-FOO-26,106,22,8,1,No,Yes
+S026,Mirpur,Traditional Retail,ACI,Home Care,ACI-HOM-26,224,21,4,3,No,Yes
+S027,Uttara,Supermarket,Unilever,Personal Care,UNI-PER-27,182,18,2,3,Yes,Yes
+S027,Uttara,Supermarket,Nestle,Beverages,NES-BEV-27,220,22,1,3,No,Yes
+S027,Uttara,Supermarket,PRAN,Food,PRA-FOO-27,129,32,2,4,No,Yes
+S027,Uttara,Supermarket,ACI,Home Care,ACI-HOM-27,225,7,2,3,No,Yes
+S028,Mohammadpur,Traditional Retail,Unilever,Personal Care,UNI-PER-28,167,5,8,1,No,Yes
+S028,Mohammadpur,Traditional Retail,Nestle,Beverages,NES-BEV-28,257,31,8,2,Yes,Yes
+S028,Mohammadpur,Traditional Retail,PRAN,Food,PRA-FOO-28,122,21,8,4,No,Yes
+S028,Mohammadpur,Traditional Retail,ACI,Home Care,ACI-HOM-28,207,3,4,2,Yes,Yes
+S029,Banani,Traditional Retail,Unilever,Personal Care,UNI-PER-29,148,27,6,1,No,Yes
+S029,Banani,Traditional Retail,Nestle,Beverages,NES-BEV-29,261,16,7,2,No,Yes
+S029,Banani,Traditional Retail,PRAN,Food,PRA-FOO-29,122,7,8,4,No,Yes
+S029,Banani,Traditional Retail,ACI,Home Care,ACI-HOM-29,223,26,6,3,No,Yes
+S030,Jatrabari,Supermarket,Unilever,Personal Care,UNI-PER-30,163,27,3,1,Yes,Yes
+S030,Jatrabari,Supermarket,Nestle,Beverages,NES-BEV-30,227,9,5,3,No,Yes
+S030,Jatrabari,Supermarket,PRAN,Food,PRA-FOO-30,137,4,3,1,No,Yes
+S030,Jatrabari,Supermarket,ACI,Home Care,ACI-HOM-30,208,17,6,2,No,Yes

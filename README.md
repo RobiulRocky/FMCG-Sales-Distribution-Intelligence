@@ -41,3 +41,9 @@ This dataset supports a demonstration of analysis workflow only. A real commerci
 
 ## Portfolio evidence
 Add your own screenshots after running the analysis and building the Power BI report. Include a short reflection explaining data limitations and what you would validate in a live field study.
+## View the dashboard and analysis
+- [Open the HTML dashboard](dashboard/index.html)
+- [Read the analysis note](reports/analysis-note.md)
+- [View the brand summary](outputs/brand-summary.csv)
+
+All dashboard figures and summaries are generated from the synthetic demonstration dataset. They are not field research findings.

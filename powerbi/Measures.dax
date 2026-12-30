@@ -1,0 +1,55 @@
+# Power BI DAX Measures — FMCG Retail Audit
+
+Create a table named `RetailAudit` from the Power Query file.
+
+```DAX
+Audit Observations = COUNTROWS(RetailAudit)
+
+Available Observations =
+CALCULATE(
+    [Audit Observations],
+    RetailAudit[available] = "Yes"
+)
+
+Numeric Distribution % =
+DIVIDE([Available Observations], [Audit Observations], 0)
+
+Average Shelf Facings =
+AVERAGE(RetailAudit[shelf_facings])
+
+Average Listed Price (BDT) =
+AVERAGE(RetailAudit[price_bdt])
+
+Promotion Observations =
+CALCULATE(
+    [Audit Observations],
+    RetailAudit[promotion] = "Yes"
+)
+
+Promotion Incidence % =
+DIVIDE([Promotion Observations], [Audit Observations], 0)
+
+Out-of-Stock Observations =
+CALCULATE(
+    [Audit Observations],
+    RetailAudit[available] = "No"
+)
+
+Out-of-Stock Rate % =
+DIVIDE([Out-of-Stock Observations], [Audit Observations], 0)
+
+Distinct Outlets = DISTINCTCOUNT(RetailAudit[store_id])
+Distinct Brands = DISTINCTCOUNT(RetailAudit[brand])
+```
+
+## Recommended report pages
+1. Executive overview: observations, numeric distribution, average facings, promotion incidence.
+2. Brand comparison: availability and average facings by brand.
+3. Area and outlet view: matrix by area, outlet type and brand.
+4. Price and promotion: descriptive price and promotion patterns.
+
+## Formatting
+Format percentage measures as Percentage with 1 decimal place; price as BDT currency; facings as 1 decimal place. Use slicers for area, brand, outlet type and promotion.
+
+## Guardrail
+The data is synthetic. Label every report page "Synthetic demonstration data — not actual market research." Avoid implying that the listed prices are comparable across unlike SKUs.

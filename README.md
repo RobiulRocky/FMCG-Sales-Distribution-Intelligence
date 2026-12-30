@@ -28,3 +28,6 @@ GitHub Actions validates the dataset and runs the analysis on pushes and pull re
 
 ## Data integrity
 **All records are synthetic.** No real shops were visited and no company data was used. Brand names are illustrative labels only; no affiliation or endorsement is implied. Figures must not be described as actual market performance or field research.
+
+## CV and interview preparation
+See [docs/cv-and-interview-notes.md](docs/cv-and-interview-notes.md) for accurate portfolio wording and interview explanations.

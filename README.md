@@ -14,14 +14,11 @@ The intended Excel dashboard uses **Microsoft Excel, Power Query, Power Pivot/DA
 ## Dashboard preview
 
 <!-- Replace these placeholders with committed screenshots before sharing the repository with recruiters. -->
-![Excel dashboard overview](images/excel-dashboard-overview.png)
-*Placeholder: add a screenshot of the Excel dashboard overview.*
+**Screenshot placeholders (files not yet committed):**
+- `images/excel-dashboard-overview.png` — dashboard overview.
+- `images/excel-dashboard-filters.png` — PivotTable and slicer interactions.
 
-![Excel dashboard filters](images/excel-dashboard-filters.png)
-*Placeholder: add a screenshot showing PivotTable/slicer interactions.*
-
-**Workbook:** [Excel dashboard workbook](excel/FMCG_Retail_Dashboard.xlsx)  
-If the workbook link is not yet available, the final `.xlsx` file has not been committed to this repository. Add the reviewed workbook at the path above before describing the Excel dashboard as downloadable.
+**Workbook status:** No `.xlsx` file is currently committed. The intended path is `excel/FMCG_Retail_Dashboard.xlsx`; add the tested workbook before sharing it as a downloadable Excel dashboard.
 
 ## Dataset and scope
 
